@@ -4,4 +4,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto](/proob_platzi)
+[Explicación del proyecto](https://github.com/jorale2133/proob_platzi/blob/main/README.md)
