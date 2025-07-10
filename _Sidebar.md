@@ -1,4 +1,4 @@
 # Este es el sidebar
 
-[Home](.Home)
+[Home](./Home)
 [Explicación del proyecto](./Proyecto)
